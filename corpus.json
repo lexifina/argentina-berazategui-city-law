@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/berazategui/acts",
+ "path": "argentina/buenos-aires/berazategui/acts",
+ "acts": 52,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Berazategui (SIBOM)",
+ "name": "Berazategui",
+ "code": "AR-B-BERAZATEGUI",
+ "language": "es",
+ "coverage": "52 acts, 52 dated versions from 2026-08-07 to 2026-10-22; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-08-07",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Berazategui (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
